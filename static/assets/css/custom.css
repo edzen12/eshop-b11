@@ -1,0 +1,37 @@
+/* Цвет текста главного слайдера */
+
+.hero-header-01 .hero-content h1,
+.hero-header-01 .hero-content p {
+    color: #ffffff !important;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+/* Затемнение фонового изображения */
+
+.hero-header-01 .bg-overlay::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to right,
+        rgba(0, 0, 0, 0.65),
+        rgba(0, 0, 0, 0.1)
+    );
+    pointer-events: none;
+}
+
+/* Белая кнопка */
+
+.hero-header-01 .hero-content .btn {
+    background-color: #ffffff;
+    border-color: #ffffff;
+    color: #111111;
+}
+
+/* Кнопка при наведении */
+
+.hero-header-01 .hero-content .btn:hover {
+    background-color: #4e7661;
+    border-color: #4e7661;
+    color: #ffffff;
+}

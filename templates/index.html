@@ -1,10 +1,20 @@
 {% extends "base.html" %} 
-
+{% load static %}
 {% block content %}
 
 <main id="content" class="wrapper layout-page">
 	<section>
-		<div class="slick-slider hero hero-header-01" data-slick-options='{&#34;arrows&#34;:false,&#34;autoplay&#34;:true,&#34;cssEase&#34;:&#34;ease-in-out&#34;,&#34;dots&#34;:false,&#34;fade&#34;:true,&#34;infinite&#34;:true,&#34;slidesToShow&#34;:1,&#34;speed&#34;:600}'>
+		<div class="slick-slider hero hero-header-01"
+     data-slick-options='{
+         "slidesToShow": 1,
+         "slidesToScroll": 1,
+         "autoplay": true,
+         "autoplaySpeed": 4000,
+         "arrows": true,
+         "dots": true,
+         "fade": true,
+         "infinite": true
+     }'>
 			<div class="vh-100 d-flex align-items-center">
 				<div class="z-index-2 container container-xxl py-21 pt-xl-10 pb-xl-11">
 					<div class="hero-content text-start">
@@ -16,8 +26,15 @@
 						<a href="home-01.html#" data-animate="fadeInUp" class="btn btn-lg btn-dark btn-hover-bg-primary btn-hover-border-primary"> Shop Now </a>
 					</div>
 				</div>
-				<div class="lazy-bg bg-overlay position-absolute z-index-1 w-100 h-100   light-mode-img" data-bg-src="./assets/images/hero-slider/hero-slider-01.jpg"></div>
-				<div class="lazy-bg bg-overlay dark-mode-img position-absolute z-index-1 w-100 h-100" data-bg-src="./assets/images/hero-slider/hero-slider-white-01.jpg"></div>
+				<div class="bg-overlay position-absolute
+            z-index-1 w-100 h-100 light-mode-img"
+     style="
+         background-image: url('https://images.pexels.com/photos/15521483/pexels-photo-15521483.jpeg');
+         background-size: cover;
+         background-position: center;
+     ">
+</div>
+				<div class="lazy-bg bg-overlay dark-mode-img position-absolute z-index-1 w-100 h-100" data-bg-src="https://images.pexels.com/photos/15521483/pexels-photo-15521483.jpeg"></div>
 			</div>
 			<div class="vh-100 d-flex align-items-center">
 				<div class="z-index-2 container container-xxl py-21 pt-xl-10 pb-xl-11">
@@ -29,9 +46,16 @@
 						</div>
 						<a href="home-01.html#" data-animate="fadeInUp" class="btn btn-lg btn-dark btn-hover-bg-primary btn-hover-border-primary"> Shop Now </a>
 					</div>
-				</div>
-				<div class="lazy-bg bg-overlay position-absolute z-index-1 w-100 h-100   light-mode-img" data-bg-src="./assets/images/hero-slider/hero-slider-02.jpg"></div>
-				<div class="lazy-bg bg-overlay dark-mode-img position-absolute z-index-1 w-100 h-100" data-bg-src="./assets/images/hero-slider/hero-slider-white-02.jpg"></div>
+				</div> 
+				<div class="bg-overlay position-absolute
+            z-index-1 w-100 h-100 light-mode-img"
+     style="
+         background-image: url('https://images.pexels.com/photos/1525041/pexels-photo-1525041.jpeg');
+         background-size: cover;
+         background-position: center;
+     ">
+</div>
+				<div class="lazy-bg bg-overlay dark-mode-img position-absolute z-index-1 w-100 h-100" data-bg-src="https://images.pexels.com/photos/1525041/pexels-photo-1525041.jpeg"></div>
 			</div>
 			<div class="vh-100 d-flex align-items-center">
 				<div class="z-index-2 container container-xxl py-21 pt-xl-10 pb-xl-11">
@@ -43,9 +67,16 @@
 						</div>
 						<a href="home-01.html#" data-animate="fadeInUp" class="btn btn-lg btn-dark btn-hover-bg-primary btn-hover-border-primary"> Shop Now </a>
 					</div>
-				</div>
-				<div class="lazy-bg bg-overlay position-absolute z-index-1 w-100 h-100   light-mode-img" data-bg-src="./assets/images/hero-slider/hero-slider-03.jpg"></div>
-				<div class="lazy-bg bg-overlay dark-mode-img position-absolute z-index-1 w-100 h-100" data-bg-src="./assets/images/hero-slider/hero-slider-white-03.jpg"></div>
+				</div> 
+				<div class="bg-overlay position-absolute
+            z-index-1 w-100 h-100 light-mode-img"
+     style="
+         background-image: url('https://99px.ru/sstorage/53/2017/11/tmb_212491_325846.jpg');
+         background-size: cover;
+         background-position: center;
+     ">
+</div>
+				<div class="lazy-bg bg-overlay dark-mode-img position-absolute z-index-1 w-100 h-100" data-bg-src="https://99px.ru/sstorage/53/2017/11/tmb_212491_325846.jpg"></div>
 			</div>
 		</div>
 	</section>
@@ -55,12 +86,33 @@
 				<h2 class="mb-5">Our Featured Products</h2>
 				<p class="fs-18px mb-0">Get the skin you want to feel</p>
 			</div>
-			<div class="slick-slider" data-slick-options='{&#34;arrows&#34;:true,&#34;dots&#34;:false,&#34;responsive&#34;:[{&#34;breakpoint&#34;:1560,&#34;settings&#34;:{&#34;arrows&#34;:false,&#34;dots&#34;:true}},{&#34;breakpoint&#34;:1200,&#34;settings&#34;:{&#34;arrows&#34;:false,&#34;dots&#34;:true,&#34;slidesToShow&#34;:3}},{&#34;breakpoint&#34;:992,&#34;settings&#34;:{&#34;arrows&#34;:false,&#34;dots&#34;:true,&#34;slidesToShow&#34;:2}},{&#34;breakpoint&#34;:576,&#34;settings&#34;:{&#34;arrows&#34;:false,&#34;dots&#34;:true,&#34;slidesToShow&#34;:1}}],&#34;slidesToShow&#34;:4}'>
+			<div class="slick-slider"
+     data-slick-options='{
+         "slidesToShow": 4,
+         "slidesToScroll": 1,
+         "autoplay": true,
+         "arrows": true,
+         "dots": false,
+         "responsive": [
+             {
+                 "breakpoint": 992,
+                 "settings": {"slidesToShow": 3}
+             },
+             {
+                 "breakpoint": 768,
+                 "settings": {"slidesToShow": 2}
+             },
+             {
+                 "breakpoint": 576,
+                 "settings": {"slidesToShow": 1}
+             }
+         ]
+     }'>
 				<div>
 					<div class="card card-product grid-1 bg-transparent border-0" data-animate="fadeInUp">
 						<figure class="card-img-top position-relative mb-7 overflow-hidden ">
 							<a href="shop/product-details-v1.html" class="hover-zoom-in d-block" title="Shield Conditioner">
-								<img src="home-01.html#" data-src="./assets/images/products/product-01-330x440.jpg" class="img-fluid lazy-image w-100" alt="Shield Conditioner" width="330" height="440">
+								<img data-src="{% static 'assets/images/products/product-01-330x440.jpg' %}" class="img-fluid lazy-image w-100">
 							</a>
 							<div class="position-absolute product-flash z-index-2 ">
 								<span class="badge badge-product-flash on-sale bg-primary">-25%</span>
@@ -164,7 +216,7 @@
 					<div class="card card-product grid-1 bg-transparent border-0" data-animate="fadeInUp">
 						<figure class="card-img-top position-relative mb-7 overflow-hidden ">
 							<a href="shop/product-details-v1.html" class="hover-zoom-in d-block" title="Perfecting Facial Oil">
-								<img src="home-01.html#" data-src="./assets/images/products/product-02-330x440.jpg" class="img-fluid lazy-image w-100" alt="Perfecting Facial Oil" width="330" height="440">
+								<img src="{% static 'assets/images/products/product-01-330x440.jpg' %}" class="img-fluid w-100">
 							</a>
 							<div class="position-absolute d-flex z-index-2 product-actions  horizontal">
 								<a class="text-body-emphasis bg-body bg-dark-hover text-light-hover rounded-circle square product-action shadow-sm add_to_cart" href="home-01.html#" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Add To Cart">
